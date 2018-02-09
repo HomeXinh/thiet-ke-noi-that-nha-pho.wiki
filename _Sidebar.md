@@ -1,3 +1,3 @@
-[thiet ke noi that chung cu](https://thietkehomexinh.com/thiet-ke-noi-that-chung-cu)
+[thiet ke noi that chung cu](https://github.com/HomeXinh/thiet-ke-noi-that-chung-cu/wiki/5-Phong-c%C3%A1ch-thi%E1%BA%BFt-k%E1%BA%BF-n%E1%BB%99i-th%E1%BA%A5t-chung-c%C6%B0-ph%E1%BB%95-bi%E1%BA%BFn-nh%E1%BA%A5t-tr%C3%AAn-th%E1%BA%BF-gi%E1%BB%9Bi)
 
-[thiet ke noi that biet thu](https://thietkehomexinh.com/thiet-ke-noi-that-biet-thu)
+[thiet ke noi that nha pho](https://github.com/HomeXinh/thiet-ke-noi-that-nha-pho/wiki/T%E1%BA%A7m-quan-tr%E1%BB%8Dng-c%E1%BB%A7a-thi%E1%BA%BFt-k%E1%BA%BF-n%E1%BB%99i-th%E1%BA%A5t-nh%C3%A0-ph%E1%BB%91)
